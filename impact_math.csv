@@ -1,0 +1,4 @@
+scenario,adoption_rate_percent,efficiency_improvement_percent,affected_buildings,affected_area_m2,energy_saved_kwh_year,co2_saved_tonnes_year,cost_saved_eur_year,people_protected,description
+low,5.0,15.0,9000,1350000,24300000.0,5661.9,3645000.0,22500,Conservative adoption with basic optimization
+medium,15.0,25.0,27000,4050000,121500000.0,28309.5,18225000.0,67500,Moderate adoption with advanced optimization
+high,30.0,40.0,54000,8100000,388800000.0,90590.4,58320000.0,135000,High adoption with full system deployment

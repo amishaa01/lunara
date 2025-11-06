@@ -1,0 +1,24 @@
+{
+  "experiment_timestamp": "2025-11-06T10:38:05.234703",
+  "competition_tracks": {
+    "track_a_build_green_ai": {
+      "energy_reduction_achieved_percent": 32.07815863965614,
+      "co2_reduction_achieved_percent": 33.82336693863282,
+      "inference_speed_improvement_percent": 26.527866833427925,
+      "model_size_reduction_percent": 20
+    },
+    "track_b_ai_for_green": {
+      "budapest_buildings_total": 180000,
+      "low_scenario_co2_saved_tonnes_year": 5661.9,
+      "medium_scenario_co2_saved_tonnes_year": 28309.5,
+      "high_scenario_co2_saved_tonnes_year": 90590.4
+    }
+  },
+  "key_achievements": [
+    "Carbon-aware scheduling implemented",
+    "Model optimization with minimal accuracy loss",
+    "Budapest-specific deployment strategy",
+    "Comprehensive impact analysis completed",
+    "All required competition files generated"
+  ]
+}
