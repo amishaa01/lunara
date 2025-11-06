@@ -1,7 +1,7 @@
 # Carbon Footprint Measurement Methodology
 
 ## Overview
-This document describes the measurement methodology used to quantify the carbon footprint reduction achieved by the Lunara system.
+This document describes the measurement methodology used to quantify the carbon footprint reduction achieved by the LUNARA system.
 
 ## Measurement Framework
 

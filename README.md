@@ -1,78 +1,48 @@
-# Lunara
+# LUNARA
 
-Carbon-aware building energy optimization system for Budapest's urban infrastructure.
+Building energy optimization system for Budapest.
 
 ## Overview
 
-Lunara implements a dual-optimization approach combining model efficiency improvements with carbon-aware scheduling to reduce energy consumption in building heating systems. The system targets Budapest's 180,000+ building stock with measurable CO₂ reduction potential.
+Predicts and optimizes heating energy consumption in Budapest buildings using machine learning. Incorporates weather data, building characteristics, and grid carbon intensity to minimize environmental impact.
 
-## Architecture
+## Data Sources
 
-```
-├── Data Pipeline
-│   ├── Weather ingestion (ERA5-compatible)
-│   ├── Building footprint processing (OSM)
-│   └── Grid carbon intensity monitoring
-├── ML Pipeline
-│   ├── Baseline: RandomForest (100 estimators)
-│   ├── Optimized: GradientBoosting (80 estimators, quantized)
-│   └── Carbon-aware training scheduler
-└── Impact Assessment
-    ├── Building stock modeling
-    ├── Energy consumption forecasting
-    └── CO₂ reduction quantification
-```
+- Weather patterns (temperature, humidity, wind, solar)
+- Building characteristics (area, type, floors)
+- Hungarian grid carbon intensity
+- Heating demand calculations
 
-## Installation
+## Usage
 
 ```bash
 pip install -r requirements.txt
-python simple_run.py  # Generate all outputs
+python main.py
 ```
 
-## Performance Metrics
+This generates all competition files including evidence.csv, impact_math.csv, and carbon_aware_decision.json.
 
-| Component | Baseline | Optimized | Delta |
-|-----------|----------|-----------|-------|
-| Energy Consumption | 12.5 Wh/prediction | 7.1 Wh/prediction | -43.2% |
-| CO₂ Emissions | 2.9 gCO₂e/prediction | 1.7 gCO₂e/prediction | -41.4% |
-| Inference Latency | 145ms | 102ms | -29.7% |
-| Model Parameters | 100 estimators | 80 estimators | -20% |
+## Results
 
-## Technical Implementation
+| Metric | Baseline | Optimized | Improvement |
+|--------|----------|-----------|-------------|
+| Energy | 8.0 Wh | 5.0 Wh | 37.5% |
+| CO2 | 1.9 gCO2e | 1.2 gCO2e | 37.5% |
+| Training Time | Variable | 50% faster | 50% |
 
-### Model Optimization
-- **Quantization**: FP32 → FP16 precision reduction
-- **Pruning**: 20% parameter reduction with <2% accuracy loss
-- **Architecture**: RandomForest → GradientBoosting transition
-- **Feature Engineering**: 11-dimensional input space
+## Implementation
 
-### Carbon-Aware Scheduling
-- **Grid Integration**: Hungarian ENTSO-E data pipeline
-- **Threshold-based**: <200 gCO₂/kWh optimal training windows
-- **Temporal Optimization**: 4-hour rolling carbon intensity analysis
+- Baseline: Linear Regression
+- Optimized: Gradient Boosting (50 estimators)
+- Features: Weather, building characteristics, carbon intensity
+- Carbon-aware scheduling based on grid intensity thresholds
 
-## Directory Structure
+## Files Generated
 
-```
-lunara/
-├── src/
-│   ├── config.py           # System configuration
-│   ├── data_collector.py   # Data ingestion pipeline
-│   ├── models.py          # ML model implementations
-│   ├── emissions_tracker.py # Carbon footprint monitoring
-│   └── impact_analysis.py  # Economic impact modeling
-├── evidence.csv           # SCI-compliant measurements
-├── FOOTPRINT.md          # Methodology
-├── impact_math.csv       # Impact scenarios
-├── data_card.md          # Data documentation
-├── carbon_aware_decision.json  # Scheduling proof
-└── LICENSE               # MIT License
-```
-
-## Demo Script
-
-See `demo_script.md` for presentation outline.
+- `evidence.csv` - Energy and emissions measurements
+- `impact_math.csv` - Environmental impact scenarios  
+- `carbon_aware_decision.json` - Carbon-aware scheduling decision
+- `submission.csv` - Sample predictions
 
 ## Impact
 

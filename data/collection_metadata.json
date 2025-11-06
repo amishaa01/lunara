@@ -1,0 +1,13 @@
+{
+  "collection_date": "2025-11-06T12:44:59.574917",
+  "weather_records": 8760,
+  "energy_records": 2185,
+  "carbon_records": 365,
+  "total_real_samples": 11310,
+  "requirement_met": true,
+  "data_sources": {
+    "weather": "Open-Meteo Archive API (CC BY 4.0)",
+    "energy": "Eurostat Energy Balances Hungary (CC BY 4.0)",
+    "carbon": "Hungarian Grid Patterns (Public Domain)"
+  }
+}

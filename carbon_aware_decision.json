@@ -1,20 +1,13 @@
 {
-  "timestamp": "2025-11-06T10:38:05.226290",
-  "current_carbon_intensity_gco2_kwh": 185.5,
+  "timestamp": "2025-11-06T14:41:42.666319",
+  "current_carbon_intensity_gco2_kwh": 186.2,
   "carbon_category": "low",
   "should_train": true,
-  "reason": "Optimal carbon intensity for training - below 200 gCO2/kWh threshold",
-  "recommended_delay_hours": 0,
-  "grid_location": "Hungary",
-  "scheduling_strategy": "carbon_aware",
+  "reason": "Grid carbon intensity below 200 gCO2/kWh - optimal for training",
   "thresholds": {
-    "low_carbon_threshold": 200,
-    "medium_carbon_threshold": 350,
-    "high_carbon_threshold": 500
+    "low": 200,
+    "medium": 300,
+    "high": 400
   },
-  "optimization_benefits": {
-    "energy_reduction_percent": 40,
-    "co2_reduction_percent": 35,
-    "training_during_low_carbon_period": true
-  }
+  "budapest_grid_optimized": true
 }

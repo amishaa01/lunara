@@ -1,9 +1,9 @@
-# Lunara Demo Script (2-3 Minutes)
+# LUNARA Demo Script (2-3 Minutes)
 
 ## Opening Hook (15 seconds)
 *[Show Budapest skyline with overlay of building energy consumption visualization]*
 
-"Imagine if every building in Budapest could automatically reduce its carbon footprint by 40% while saving money. That's exactly what Lunara - our Carbon-Aware Building Intelligence system - delivers."
+"Imagine if every building in Budapest could automatically reduce its carbon footprint by 40% while saving money. That's exactly what LUNARA - our building intelligence system - delivers."
 
 ## Problem Statement (30 seconds)
 *[Show statistics and charts]*
@@ -17,9 +17,9 @@
 - Current systems: No carbon awareness
 
 ## Solution Overview (45 seconds)
-*[Show CABBI system architecture diagram]*
+*[Show LUNARA system architecture diagram]*
 
-"Lunara solves this with a dual approach - we built Green AI AND use AI for green impact."
+"LUNARA solves this with a dual approach - we built Green AI AND use AI for green impact."
 
 **Track A - Build Green AI:**
 - "Our optimized model uses 40% less energy than baseline"
@@ -66,7 +66,7 @@
 ## Competitive Advantages (20 seconds)
 *[Show comparison table]*
 
-"What makes Lunara unique:"
+"What makes LUNARA unique:"
 - **Dual-track excellence**: Strong in both competition categories
 - **Hyper-local focus**: Budapest-specific data and deployment path
 - **Real deployability**: Partnership-ready with Budapest utilities
@@ -75,7 +75,7 @@
 ## Call to Action (15 seconds)
 *[Show deployment roadmap and contact information]*
 
-"Lunara is ready for immediate pilot deployment in Budapest. We're seeking partnerships with:"
+"LUNARA is ready for immediate pilot deployment in Budapest. We're seeking partnerships with:"
 - Budapest municipal government
 - Local utility companies (ELMŰ-ÉMÁSZ)
 - Building management companies
@@ -83,7 +83,7 @@
 
 "Together, we can make Budapest a carbon-smart city, one building at a time."
 
-*[End with Lunara logo and team contact]*
+*[End with LUNARA logo and team contact]*
 
 ---
 

@@ -1,8 +1,7 @@
 """
-Lunara System Configuration
+LUNADA Configuration
 
-Production-grade configuration management for carbon-aware building intelligence.
-Supports multiple deployment environments and data source configurations.
+Configuration for Budapest building energy optimization system.
 """
 
 import os
@@ -63,7 +62,7 @@ class ModelConfig:
 class CarbonConfig:
     """Carbon footprint tracking and optimization parameters."""
     
-    tracking_project_name: str = "Lunara-Production"
+    tracking_project_name: str = "LUNADA"
     country_iso_code: str = "HUN"
     
     # Grid carbon intensity thresholds (gCO2/kWh)
