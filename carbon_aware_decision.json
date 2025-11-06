@@ -1,13 +1,13 @@
 {
-  "timestamp": "2025-11-06T14:41:42.666319",
-  "current_carbon_intensity_gco2_kwh": 186.2,
-  "carbon_category": "low",
+  "timestamp": "2025-11-06T14:55:36.712408",
+  "current_carbon_intensity_gco2_kwh": 307.2,
+  "carbon_category": "medium",
   "should_train": true,
-  "reason": "Grid carbon intensity below 200 gCO2/kWh - optimal for training",
+  "reason": "Medium carbon intensity - training acceptable",
   "thresholds": {
-    "low": 200,
-    "medium": 300,
-    "high": 400
-  },
-  "budapest_grid_optimized": true
+    "low": 250,
+    "medium": 400,
+    "high": 600,
+    "very_high": 1000
+  }
 }
