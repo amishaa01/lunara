@@ -15,3 +15,4 @@
 *.exe filter=lfs diff=lfs merge=lfs -text
 *.pt filter=lfs diff=lfs merge=lfs -text
 >>>>>>> f9c1ded399a0b547bb6fba7868ab5d658a4bed7b
+*.ext filter=lfs diff=lfs merge=lfs -text
