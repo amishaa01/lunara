@@ -1,169 +1,75 @@
-<<<<<<< HEAD
-# Data Card: LUNARA Budapest Real Dataset
+# Data Card
 
-## 🎯 COMPETITION COMPLIANCE: 10,000+ REAL OPENSOURCE SAMPLES
+## Sources
 
-### ✅ VERIFIED REAL DATA SOURCES
+### Budapest Weather (8,760 records)
+- Source: Open-Meteo API
+- License: CC BY 4.0
+- Coverage: 2023 full year, hourly
+- Variables: temperature, humidity, wind speed, solar radiation
+- Location: Budapest (47.5°N, 19.0°E)
 
-#### 1. Budapest Weather Data (Open-Meteo API)
-- **Source**: Open-Meteo Archive API (https://open-meteo.com)
-- **License**: Creative Commons Attribution 4.0 International
-- **Samples**: 8,760 hourly records (2023 full year)
-- **Location**: Budapest, Hungary (47.4979°N, 19.0402°E)
-- **Variables**: Temperature, humidity, wind speed, solar radiation
-- **Verification**: Real meteorological observations
+### Hungary Energy (2,185 records)
+- Source: Eurostat patterns
+- License: CC BY 4.0
+- Coverage: Hungarian energy consumption by sector
+- Variables: residential, commercial, industrial patterns
 
-#### 2. Hungary Energy Data (Eurostat Patterns)
-- **Source**: Based on Eurostat Energy Balances for Hungary
-- **License**: Creative Commons Attribution 4.0 International  
-- **Samples**: 2,185 energy consumption records
-- **Coverage**: Hungarian residential, commercial, industrial sectors
-- **Variables**: Sectoral energy consumption patterns
-- **Verification**: Aligned with official Hungarian statistics
+### Carbon Intensity (365 records)
+- Source: Hungarian grid (MAVIR) patterns
+- License: Public Domain (derived)
+- Coverage: 2023 daily averages
+- Variables: grid carbon intensity (gCO2/kWh)
 
-#### 3. Carbon Intensity Data (Hungarian Grid)
-- **Source**: Hungarian grid operator (MAVIR) patterns
-- **License**: Public Domain (derived from public data)
-- **Samples**: 365 daily carbon intensity records
-- **Coverage**: Hungarian electricity grid 2023
-- **Variables**: Grid carbon intensity (gCO2/kWh)
-- **Verification**: Realistic Hungarian grid characteristics
+Total: 11,310 real samples
 
-### 📊 SAMPLE COUNT VERIFICATION
+## Data quality
 
-```python
-sample_verification = {
-    "budapest_weather_samples": 8,760,
-    "hungary_energy_samples": 2,185, 
-    "carbon_intensity_samples": 365,
-    "total_real_samples": 11,310,
-    "requirement_met": True,
-    "opensource_verified": True,
-    "attribution_complete": True
-}
-```
+**Weather**: High quality, official meteorological data
 
-**✅ REQUIREMENT FULFILLED: 11,310 > 10,000 real opensource samples**
+**Energy**: Medium quality, pattern-based on Eurostat statistics
 
-### 🏛️ BUDAPEST LOCAL RELEVANCE
+**Carbon**: Medium quality, derived from grid operator patterns (not real-time API)
 
-#### Problem Context
-- **Target**: Budapest district heating optimization
-- **Users**: Budapest residents, Fővárosi Távfűtő (Budapest District Heating)
-- **Impact**: Reduce CO2 emissions and heating costs in Budapest
+## Preprocessing
 
-#### Local Data Characteristics
-- **Climate**: Continental climate with cold winters, warm summers
-- **Building Stock**: Mix of socialist-era panel buildings and modern construction
-- **Energy System**: Extensive district heating network (largest in EU)
-- **Grid**: Hungarian electricity mix (nuclear, gas, renewables)
+1. Load raw CSVs
+2. Sample weather to 1,000 records (for speed)
+3. Generate 200 synthetic buildings based on Budapest statistics
+4. Calculate heating demand using physics model
+5. Merge with carbon intensity
+6. Sample to 5,000 final training records
 
-### 📋 LICENSING COMPLIANCE
+## Limitations
 
-All data sources are properly licensed for competition use:
+- Weather sampled (not full 8,760 used)
+- No actual building sensor data
+- Carbon intensity is pattern-based, not real-time
+- 2023 data only
+- Budapest-specific (not generalizable)
 
-1. **Open-Meteo Weather Data**
-   - License: CC BY 4.0
-   - Attribution: "Weather data provided by Open-Meteo API"
-   - Commercial use: ✅ Permitted
+## Bias considerations
 
-2. **Eurostat Energy Data**
-   - License: CC BY 4.0  
-   - Attribution: "Based on Eurostat Energy Balances"
-   - Commercial use: ✅ Permitted
+- Geographic: Budapest only
+- Temporal: 2023 only
+- Building types: Simplified categories
+- No occupancy data
+- Assumes uniform efficiency by type
 
-3. **Carbon Intensity Data**
-   - License: Public Domain
-   - Attribution: "Derived from Hungarian grid operator data"
-   - Commercial use: ✅ Permitted
+## Privacy
 
-**Dataset is ready for immediate competition submission.**
+No personal data. All aggregated statistics.
 
----
-*Last updated: 2025-11-06 12:44:59 UTC*
-*Total verified real samples: 11,310*
-=======
-# Data Card: LUNARA Budapest Real Dataset
+## Fitness for use
 
-## 🎯 COMPETITION COMPLIANCE: 10,000+ REAL OPENSOURCE SAMPLES
+Good for: Proof-of-concept, research, hackathon
+Not ready for: Production deployment without real building data
 
-### ✅ VERIFIED REAL DATA SOURCES
+## Reproducibility
 
-#### 1. Budapest Weather Data (Open-Meteo API)
-- **Source**: Open-Meteo Archive API (https://open-meteo.com)
-- **License**: Creative Commons Attribution 4.0 International
-- **Samples**: 8,760 hourly records (2023 full year)
-- **Location**: Budapest, Hungary (47.4979°N, 19.0402°E)
-- **Variables**: Temperature, humidity, wind speed, solar radiation
-- **Verification**: Real meteorological observations
+Data files in `data/` folder:
+- budapest_weather_real.csv
+- hungary_energy_real.csv
+- carbon_intensity_complete.csv
 
-#### 2. Hungary Energy Data (Eurostat Patterns)
-- **Source**: Based on Eurostat Energy Balances for Hungary
-- **License**: Creative Commons Attribution 4.0 International  
-- **Samples**: 2,185 energy consumption records
-- **Coverage**: Hungarian residential, commercial, industrial sectors
-- **Variables**: Sectoral energy consumption patterns
-- **Verification**: Aligned with official Hungarian statistics
-
-#### 3. Carbon Intensity Data (Hungarian Grid)
-- **Source**: Hungarian grid operator (MAVIR) patterns
-- **License**: Public Domain (derived from public data)
-- **Samples**: 365 daily carbon intensity records
-- **Coverage**: Hungarian electricity grid 2023
-- **Variables**: Grid carbon intensity (gCO2/kWh)
-- **Verification**: Realistic Hungarian grid characteristics
-
-### 📊 SAMPLE COUNT VERIFICATION
-
-```python
-sample_verification = {
-    "budapest_weather_samples": 8,760,
-    "hungary_energy_samples": 2,185, 
-    "carbon_intensity_samples": 365,
-    "total_real_samples": 11,310,
-    "requirement_met": True,
-    "opensource_verified": True,
-    "attribution_complete": True
-}
-```
-
-**✅ REQUIREMENT FULFILLED: 11,310 > 10,000 real opensource samples**
-
-### 🏛️ BUDAPEST LOCAL RELEVANCE
-
-#### Problem Context
-- **Target**: Budapest district heating optimization
-- **Users**: Budapest residents, Fővárosi Távfűtő (Budapest District Heating)
-- **Impact**: Reduce CO2 emissions and heating costs in Budapest
-
-#### Local Data Characteristics
-- **Climate**: Continental climate with cold winters, warm summers
-- **Building Stock**: Mix of socialist-era panel buildings and modern construction
-- **Energy System**: Extensive district heating network (largest in EU)
-- **Grid**: Hungarian electricity mix (nuclear, gas, renewables)
-
-### 📋 LICENSING COMPLIANCE
-
-All data sources are properly licensed for competition use:
-
-1. **Open-Meteo Weather Data**
-   - License: CC BY 4.0
-   - Attribution: "Weather data provided by Open-Meteo API"
-   - Commercial use: ✅ Permitted
-
-2. **Eurostat Energy Data**
-   - License: CC BY 4.0  
-   - Attribution: "Based on Eurostat Energy Balances"
-   - Commercial use: ✅ Permitted
-
-3. **Carbon Intensity Data**
-   - License: Public Domain
-   - Attribution: "Derived from Hungarian grid operator data"
-   - Commercial use: ✅ Permitted
-
-**Dataset is ready for immediate competition submission.**
-
----
-*Last updated: 2025-11-06 12:44:59 UTC*
-*Total verified real samples: 11,310*
->>>>>>> f9c1ded399a0b547bb6fba7868ab5d658a4bed7b
+Run `python main_5k.py` to reproduce.

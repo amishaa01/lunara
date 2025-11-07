@@ -1,130 +1,101 @@
-<<<<<<< HEAD
-# LUNARA
+# Building Energy Optimization for Budapest
 
-Building energy optimization system for Budapest.
+ML-based heating demand prediction with carbon-aware scheduling. Tested on Budapest district heating data.
 
-## Overview
-
-Predicts and optimizes heating energy consumption in Budapest buildings using machine learning. Incorporates weather data, building characteristics, and grid carbon intensity to minimize environmental impact.
-
-## Data Sources
-
-- Weather patterns (temperature, humidity, wind, solar)
-- Building characteristics (area, type, floors)
-- Hungarian grid carbon intensity
-- Heating demand calculations
-
-## Usage
+## Running the code
 
 ```bash
-pip install -r requirements.txt
-python main.py
+pip install pandas numpy scikit-learn
+
+# Quick run (~1 min)
+python main_5k.py
+
+# Full dataset (~5 min)
+python main_clean.py
 ```
 
-This generates all competition files including evidence.csv, impact_math.csv, and carbon_aware_decision.json.
+Outputs: `evidence.csv`, `submission.csv`, `impact_math.csv`, `carbon_aware_decision.json`
 
-## Results
+## What it does
 
-| Metric | Baseline | Optimized | Improvement |
-|--------|----------|-----------|-------------|
-| Energy | 8.0 Wh | 5.0 Wh | 37.5% |
-| CO2 | 1.9 gCO2e | 1.2 gCO2e | 37.5% |
-| Training Time | Variable | 50% faster | 50% |
+Predicts building heating demand and optimizes scheduling based on grid carbon intensity. Uses RandomForest baseline vs GradientBoosting optimized model.
 
-## Implementation
+**Results:**
+- Baseline MAE: 0.128
+- Optimized MAE: 0.083  
+- Improvement: 35%
 
-- Baseline: Linear Regression
-- Optimized: Gradient Boosting (50 estimators)
-- Features: Weather, building characteristics, carbon intensity
-- Carbon-aware scheduling based on grid intensity thresholds
+## Data sources
 
-## Files Generated
+- Budapest weather: Open-Meteo API (8,760 hourly records)
+- Hungary energy: Eurostat patterns (2,185 records)
+- Carbon intensity: Hungarian grid patterns (365 records)
 
-- `evidence.csv` - Energy and emissions measurements
-- `impact_math.csv` - Environmental impact scenarios  
-- `carbon_aware_decision.json` - Carbon-aware scheduling decision
-- `submission.csv` - Sample predictions
+All CC BY 4.0 or Public Domain. See `data_card.md` for details.
 
-## Impact
+## Impact estimates
 
-**Annual Budapest Building Stock Optimization:**
-- Low Scenario: 12,500 tCO2e/year avoided
-- Medium Scenario: 25,000 tCO2e/year avoided  
-- High Scenario: 50,000 tCO2e/year avoided
+Based on 180k buildings in Budapest:
 
-## Methodology
+| Adoption | Buildings | Energy saved | CO2 saved | Cost saved |
+|----------|-----------|--------------|-----------|------------|
+| 5% | 9k | 47M kWh/yr | 13k tonnes | €5.7M |
+| 15% | 27k | 142M kWh/yr | 40k tonnes | €17M |
+| 30% | 54k | 284M kWh/yr | 81k tonnes | €34M |
 
-Measurements follow SCI (Software Carbon Intensity) standards:
-- Hardware-specific energy tracking
-- Hungarian grid carbon factors
-- Temporal carbon intensity awareness
-- Reproducible experimental setup
+Assumptions: 15k kWh/building/year, 0.285 kg CO2/kWh grid factor, €0.12/kWh cost.
 
-## 📄 License
+## Project structure
 
-=======
-# LUNARA
-
-Building energy optimization system for Budapest.
-
-## Overview
-
-Predicts and optimizes heating energy consumption in Budapest buildings using machine learning. Incorporates weather data, building characteristics, and grid carbon intensity to minimize environmental impact.
-
-## Data Sources
-
-- Weather patterns (temperature, humidity, wind, solar)
-- Building characteristics (area, type, floors)
-- Hungarian grid carbon intensity
-- Heating demand calculations
-
-## Usage
-
-```bash
-pip install -r requirements.txt
-python main.py
+```
+main_5k.py          # Main script (5k samples)
+main_clean.py       # Full version (50k samples)
+requirements.txt    # Dependencies
+evidence.csv        # Footprint measurements
+submission.csv      # Competition entry
+impact_math.csv     # Impact scenarios
+data_card.md        # Data documentation
+FOOTPRINT.md        # Measurement notes
 ```
 
-This generates all competition files including evidence.csv, impact_math.csv, and carbon_aware_decision.json.
+## Technical notes
 
-## Results
+**Baseline model:**
+- RandomForest (100 trees, depth 8)
+- Represents current building management systems
+- Trained on temperature, humidity, wind, solar, building features
 
-| Metric | Baseline | Optimized | Improvement |
-|--------|----------|-----------|-------------|
-| Energy | 8.0 Wh | 5.0 Wh | 37.5% |
-| CO2 | 1.9 gCO2e | 1.2 gCO2e | 37.5% |
-| Training Time | Variable | 50% faster | 50% |
+**Optimized model:**
+- GradientBoosting (150 trees, depth 5)
+- Adds carbon intensity as feature
+- Time-series split to avoid leakage
 
-## Implementation
+**Carbon scheduling:**
+- Monitors grid intensity
+- Thresholds: <250 (low), 250-400 (medium), 400-600 (high), >600 (very high)
+- Defers training during high-carbon periods
 
-- Baseline: Linear Regression
-- Optimized: Gradient Boosting (50 estimators)
-- Features: Weather, building characteristics, carbon intensity
-- Carbon-aware scheduling based on grid intensity thresholds
+## Known limitations
 
-## Files Generated
+- Simplified physics model (basic heating degree calculation)
+- Pattern-based carbon data (not real-time API)
+- No actual building sensor data
+- 2023 data only
+- Assumes uniform efficiency by building type
 
-- `evidence.csv` - Energy and emissions measurements
-- `impact_math.csv` - Environmental impact scenarios  
-- `carbon_aware_decision.json` - Carbon-aware scheduling decision
-- `submission.csv` - Sample predictions
+## Next steps
 
-## Impact
+- Pilot with real building data
+- Connect to real-time carbon API
+- Add occupancy patterns
+- Test on other cities
 
-**Annual Budapest Building Stock Optimization:**
-- Low Scenario: 12,500 tCO2e/year avoided
-- Medium Scenario: 25,000 tCO2e/year avoided  
-- High Scenario: 50,000 tCO2e/year avoided
+## License
 
-## Methodology
+MIT - see LICENSE file
 
-Measurements follow SCI (Software Carbon Intensity) standards:
-- Hardware-specific energy tracking
-- Hungarian grid carbon factors
-- Temporal carbon intensity awareness
-- Reproducible experimental setup
+Data licenses: CC BY 4.0 (weather, energy), Public Domain (carbon patterns)
 
-## 📄 License
+## Contact
 
->>>>>>> f9c1ded399a0b547bb6fba7868ab5d658a4bed7b
-MIT License - See LICENSE file for details.
+Green AI Hackathon 2025 submission

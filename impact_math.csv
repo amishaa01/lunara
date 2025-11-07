@@ -1,11 +1,4 @@
-<<<<<<< HEAD
 scenario,adoption_rate_percent,efficiency_improvement_percent,affected_buildings,energy_saved_kwh_year,co2_saved_tonnes_year,cost_saved_eur_year,people_impacted
-conservative,5,23.2,9000,31309351.202726632,8923.2,3757122.0,20700
-moderate,15,23.2,27000,93928053.6081799,26769.5,11271366.0,62099
-aggressive,30,23.2,54000,187856107.2163598,53539.0,22542733.0,124199
-=======
-scenario,adoption_rate_percent,efficiency_improvement_percent,affected_buildings,energy_saved_kwh_year,co2_saved_tonnes_year,cost_saved_eur_year,people_impacted
-conservative,5,23.2,9000,31309351.202726632,8923.2,3757122.0,20700
-moderate,15,23.2,27000,93928053.6081799,26769.5,11271366.0,62099
-aggressive,30,23.2,54000,187856107.2163598,53539.0,22542733.0,124199
->>>>>>> f9c1ded399a0b547bb6fba7868ab5d658a4bed7b
+conservative,5,28.0,9000,37827457.80213829,10780.8,4539295.0,20700
+moderate,15,28.0,27000,113482373.40641487,32342.5,13617885.0,62099
+aggressive,30,28.0,54000,226964746.81282973,64685.0,27235770.0,124199

@@ -1,7 +1,6 @@
-<<<<<<< HEAD
 {
-  "timestamp": "2025-11-06T14:55:36.712408",
-  "current_carbon_intensity_gco2_kwh": 307.2,
+  "timestamp": "2025-11-07T12:32:53.616686",
+  "current_carbon_intensity_gco2_kwh": 347.6,
   "carbon_category": "medium",
   "should_train": true,
   "reason": "Medium carbon intensity - training acceptable",
@@ -11,18 +10,4 @@
     "high": 600,
     "very_high": 1000
   }
-=======
-{
-  "timestamp": "2025-11-06T14:55:36.712408",
-  "current_carbon_intensity_gco2_kwh": 307.2,
-  "carbon_category": "medium",
-  "should_train": true,
-  "reason": "Medium carbon intensity - training acceptable",
-  "thresholds": {
-    "low": 250,
-    "medium": 400,
-    "high": 600,
-    "very_high": 1000
-  }
->>>>>>> f9c1ded399a0b547bb6fba7868ab5d658a4bed7b
 }
