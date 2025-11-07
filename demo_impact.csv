@@ -1,4 +1,11 @@
+<<<<<<< HEAD
 scenario,adoption_rate_pct,affected_buildings,energy_saved_kwh_year,co2_saved_tonnes_year,cost_saved_eur_year
 Conservative,5,9000,53529188,15255,6423502
 Moderate,15,27000,160587566,45767,19270508
 Aggressive,30,54000,321175133,91534,38541016
+=======
+scenario,adoption_rate_pct,affected_buildings,energy_saved_kwh_year,co2_saved_tonnes_year,cost_saved_eur_year
+Conservative,5,9000,53529188,15255,6423502
+Moderate,15,27000,160587566,45767,19270508
+Aggressive,30,54000,321175133,91534,38541016
+>>>>>>> f9c1ded399a0b547bb6fba7868ab5d658a4bed7b

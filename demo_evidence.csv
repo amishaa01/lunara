@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 run_id,phase,mae,model
 demo_001,baseline,0.12055040314600847,RandomForestRegressor
 demo_002,optimized,0.0727506600958227,GradientBoostingRegressor
+=======
+run_id,phase,mae,model
+demo_001,baseline,0.12055040314600847,RandomForestRegressor
+demo_002,optimized,0.0727506600958227,GradientBoostingRegressor
+>>>>>>> f9c1ded399a0b547bb6fba7868ab5d658a4bed7b
