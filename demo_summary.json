@@ -1,0 +1,43 @@
+{
+  "timestamp": "2025-11-06T15:08:01.743607",
+  "model_performance": {
+    "baseline": {
+      "model": "RandomForestRegressor",
+      "mae": 0.12055040314600847,
+      "r2": 0.994248983814959
+    },
+    "optimized": {
+      "model": "GradientBoostingRegressor",
+      "mae": 0.0727506600958227,
+      "r2": 0.9984150273620123
+    },
+    "improvement": 39.65125109726226
+  },
+  "impact_scenarios": [
+    {
+      "scenario": "Conservative",
+      "adoption_rate_pct": 5,
+      "affected_buildings": 9000,
+      "energy_saved_kwh_year": 53529188,
+      "co2_saved_tonnes_year": 15255,
+      "cost_saved_eur_year": 6423502
+    },
+    {
+      "scenario": "Moderate",
+      "adoption_rate_pct": 15,
+      "affected_buildings": 27000,
+      "energy_saved_kwh_year": 160587566,
+      "co2_saved_tonnes_year": 45767,
+      "cost_saved_eur_year": 19270508
+    },
+    {
+      "scenario": "Aggressive",
+      "adoption_rate_pct": 30,
+      "affected_buildings": 54000,
+      "energy_saved_kwh_year": 321175133,
+      "co2_saved_tonnes_year": 91534,
+      "cost_saved_eur_year": 38541016
+    }
+  ],
+  "improvement_pct": 39.65125109726226
+}
