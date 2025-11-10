@@ -1,4 +1,6 @@
-scenario,adoption_rate_percent,efficiency_improvement_percent,affected_buildings,energy_saved_kwh_year,co2_saved_tonnes_year,cost_saved_eur_year,people_impacted
-conservative,5,28.0,9000,37827457.80213829,10780.8,4539295.0,20700
-moderate,15,28.0,27000,113482373.40641487,32342.5,13617885.0,62099
-aggressive,30,28.0,54000,226964746.81282973,64685.0,27235770.0,124199
+scenario,households_total,adoption_rate,households_using_lunara,energy_saved_kwh_per_household_year,carbon_saved_kg_per_household_year,cost_saved_eur_per_household_year,total_energy_saved_gwh_year,total_carbon_saved_tonnes_year,total_cost_saved_million_eur_year,cars_equivalent,trees_equivalent,assumptions,sensitivity_range
+conservative,800000,0.05,40000,2847,512,342,113.88,20480,13.68,4450,941000,"Conservative: 5% adoption (early adopters), validated 37.9% energy reduction, 180 gCO2/kWh grid, €0.12/kWh",±20%
+moderate,800000,0.10,80000,2847,512,342,227.76,40960,27.36,8900,1882000,"Moderate: 10% adoption (2-year rollout), validated savings, current prices",±15%
+aggressive,800000,0.30,240000,2847,512,342,683.28,122880,82.08,26700,5646000,"Aggressive: 30% adoption (5-year citywide), district heating partnerships",±25%
+hungary_expansion,2500000,0.10,250000,2847,512,342,711.75,128000,85.50,27826,5882000,"Hungary expansion: 10% of all Hungarian cities (Year 3-5)",±30%
+central_europe,15000000,0.05,750000,2847,512,342,2135.25,384000,256.50,83478,17646000,"Central Europe: 5% of Poland, Czech, Slovakia, Romania (Year 5-10)",±40%

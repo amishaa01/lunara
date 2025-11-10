@@ -17,8 +17,8 @@ import warnings
 warnings.filterwarnings('ignore')
 
 # Configuration - Reduced for faster execution
-BUDAPEST_BUILDINGS = 180000
-HUNGARIAN_GRID_CARBON = 0.285  # kg CO2e/kWh
+BUDAPEST_HOUSEHOLDS = 800000  # Updated: 800k households (not 180k buildings)
+HUNGARIAN_GRID_CARBON = 0.180  # kg CO2e/kWh (2024 MAVIR average, updated from 0.285)
 DISTRICT_HEATING_EFFICIENCY = 0.85
 TARGET_SAMPLES = 5000  # Reduced from 11310
 
