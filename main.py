@@ -16,8 +16,8 @@ import warnings
 warnings.filterwarnings('ignore')
 
 # Budapest-specific configuration
-BUDAPEST_BUILDINGS = 180000  # Total buildings in Budapest
-HUNGARIAN_GRID_CARBON = 0.285  # kg CO2e/kWh for Hungarian grid
+BUDAPEST_HOUSEHOLDS = 800000  # Updated  # Total buildings in Budapest
+HUNGARIAN_GRID_CARBON = 0.180  # Updated  # kg CO2e/kWh for Hungarian grid
 DISTRICT_HEATING_EFFICIENCY = 0.85  # Budapest district heating efficiency
 REAL_DATA_SAMPLES = 11310  # Verified real opensource samples
 
@@ -410,7 +410,7 @@ def update_impact_calculations():
     scenarios = []
     
     # Budapest parameters
-    budapest_buildings = 180000
+    BUDAPEST_HOUSEHOLDS = 800000  # Updated
     avg_heating_kwh_per_building = 15000
     hungarian_carbon_factor = 0.285  # kg CO2e/kWh
     heating_cost_per_kwh = 0.12  # EUR per kWh
@@ -575,8 +575,8 @@ import warnings
 warnings.filterwarnings('ignore')
 
 # Budapest-specific configuration
-BUDAPEST_BUILDINGS = 180000  # Total buildings in Budapest
-HUNGARIAN_GRID_CARBON = 0.285  # kg CO2e/kWh for Hungarian grid
+BUDAPEST_HOUSEHOLDS = 800000  # Updated  # Total buildings in Budapest
+HUNGARIAN_GRID_CARBON = 0.180  # Updated  # kg CO2e/kWh for Hungarian grid
 DISTRICT_HEATING_EFFICIENCY = 0.85  # Budapest district heating efficiency
 REAL_DATA_SAMPLES = 11310  # Verified real opensource samples
 
@@ -969,7 +969,7 @@ def update_impact_calculations():
     scenarios = []
     
     # Budapest parameters
-    budapest_buildings = 180000
+    BUDAPEST_HOUSEHOLDS = 800000  # Updated
     avg_heating_kwh_per_building = 15000
     hungarian_carbon_factor = 0.285  # kg CO2e/kWh
     heating_cost_per_kwh = 0.12  # EUR per kWh

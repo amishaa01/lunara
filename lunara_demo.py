@@ -25,8 +25,8 @@ print("=" * 50)
 
 # Configuration
 MAX_BUILDINGS = 100
-BUDAPEST_BUILDINGS = 180000
-HUNGARIAN_GRID_CARBON = 0.285  # kg CO2e/kWh
+BUDAPEST_HOUSEHOLDS = 800000  # Updated
+HUNGARIAN_GRID_CARBON = 0.180  # Updated  # kg CO2e/kWh
 
 def create_demo_data():
     """Create demo dataset for quick testing."""
@@ -427,8 +427,8 @@ print("=" * 50)
 
 # Configuration
 MAX_BUILDINGS = 100
-BUDAPEST_BUILDINGS = 180000
-HUNGARIAN_GRID_CARBON = 0.285  # kg CO2e/kWh
+BUDAPEST_HOUSEHOLDS = 800000  # Updated
+HUNGARIAN_GRID_CARBON = 0.180  # Updated  # kg CO2e/kWh
 
 def create_demo_data():
     """Create demo dataset for quick testing."""

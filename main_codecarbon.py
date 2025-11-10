@@ -285,7 +285,7 @@ evidence_data.append({
     'hardware': 'CPU',
     'region': 'EU_CENTRAL',
     'timestamp_utc': datetime.utcnow().isoformat(),
-    'kWh': emissions_baseline / 0.285 if emissions_baseline else 0,  # Convert from kg CO₂
+    'kWh': emissions_baseline / 0.180 if emissions_baseline else 0,  # Convert from kg CO₂ (updated grid factor)
     'kgCO2e': emissions_baseline if emissions_baseline else 0,
     'water_L': (emissions_baseline / 0.285 * 1.8) if emissions_baseline else 0,  # 1.8L per kWh
     'runtime_s': runtime_baseline,
@@ -303,7 +303,7 @@ evidence_data.append({
     'hardware': 'CPU',
     'region': 'EU_NORTH',
     'timestamp_utc': datetime.utcnow().isoformat(),
-    'kWh': emissions_optimized / 0.120 if emissions_optimized else 0,  # EU_NORTH grid factor
+    'kWh': emissions_optimized / 0.120 if emissions_optimized else 0,  # EU_NORTH grid factor (low-carbon)
     'kgCO2e': emissions_optimized if emissions_optimized else 0,
     'water_L': (emissions_optimized / 0.120 * 1.8) if emissions_optimized else 0,
     'runtime_s': runtime_optimized,

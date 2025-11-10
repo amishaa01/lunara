@@ -25,8 +25,8 @@ import warnings
 warnings.filterwarnings('ignore')
 
 # Budapest-specific configuration
-BUDAPEST_BUILDINGS = 180000
-HUNGARIAN_GRID_CARBON = 0.285  # kg CO2e/kWh
+BUDAPEST_HOUSEHOLDS = 800000  # Updated
+HUNGARIAN_GRID_CARBON = 0.180  # Updated  # kg CO2e/kWh
 DISTRICT_HEATING_EFFICIENCY = 0.85
 REAL_DATA_SAMPLES = 11310
 
@@ -470,8 +470,8 @@ import warnings
 warnings.filterwarnings('ignore')
 
 # Budapest-specific configuration
-BUDAPEST_BUILDINGS = 180000
-HUNGARIAN_GRID_CARBON = 0.285  # kg CO2e/kWh
+BUDAPEST_HOUSEHOLDS = 800000  # Updated
+HUNGARIAN_GRID_CARBON = 0.180  # Updated  # kg CO2e/kWh
 DISTRICT_HEATING_EFFICIENCY = 0.85
 REAL_DATA_SAMPLES = 11310
 
